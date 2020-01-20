@@ -1,0 +1,11 @@
+Is this affecting your income or finances? Do you need money while your lawsuit is pending? Tribeca Capital Group can help. Tribeca Capital Group provides pre-settlement loans to people who need cash while their lawsuits are pending. 
+
+Pre-settlement loans are not loans. They are non-recourse cash advances on your lawsuit. Tribeca Capital Group assumes the risk. You pay nothing. No up front or out of pocket fees. If you qualify for an advance, Tribeca Capital Group can help get you the cash you need fast. Whether you need $1,000 or $50,000 or $200,000, Tribeca Capital Group can get you the amount you need while your case is pending. Don’t worry about bills piling up or the inability to make payments on your rent, mortgage, car payment or medical bills. 
+
+Tribeca Lawsuit Loans is the place for your pre-settlement funding. Tribeca provides no risk lawsuit loans based upon the nature of your injury and your financial needs. You may wonder “how does this work?” Well, pre-settlement loans and lawsuit cash advances do not place any costs or burdens to you and the risk is placed on Tribeca. If Tribeca takes your case, Tribeca will assume the risk of your case being resolved in your favor. There is no risk to you. That’s the good news.  In the event your case loses, you have nothing to pay and no costs incurred when you obtain a pre-settlement loan from Tribeca Capital Group. All costs and losses are borne by Tribeca, not you. Contact Tribeca and for an assessment of your case and needs. Tribeca Lawsuit Loans handles all claims promptly which means you won’t have to wait to receive your pre-settlement loan once its approved. 
+
+Contact Tribeca Capital Group today for your pre-settlement loan cash advance. Tribeca will work closely with your attorney to assure your financial needs are met. Don’t let your case and its financial strains it causes keep you awake at night. There is nothing to hold you back from receiving the financial help you need. Tribeca Capital Group is here. Call today and let Tribeca Lawsuit Loans help you and your family. 
+
+Tribeca Capital Group can fund your case today so don’t wait any longer. Call Tribeca Capital Group today at 866-388-2288 or info@tribecacapllc.com.
+Visit us at: [Tribeca Lawsuit Loans](https://tribecalawsuitloans.com/)
+
